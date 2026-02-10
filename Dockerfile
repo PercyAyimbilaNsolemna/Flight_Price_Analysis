@@ -2,13 +2,25 @@ FROM apache/airflow:2.8.1
 
 USER root
 
+# Install Java + tools
 RUN apt-get update && apt-get install -y \
+    openjdk-17-jdk \
     gcc \
-    && apt-get clean
+    curl \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create jars directory
+RUN mkdir -p /opt/spark/jars
+
+# Download MySQL JDBC driver
+RUN curl -L \
+  https://repo1.maven.org/maven2/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar \
+  -o /opt/spark/jars/mysql-connector-j-8.3.0.jar
 
 USER airflow
 
-# Install Airflow providers + Python libs
+# Python deps
 RUN pip install --no-cache-dir \
     pandas \
     numpy \
@@ -16,4 +28,5 @@ RUN pip install --no-cache-dir \
     psycopg2-binary \
     mysql-connector-python \
     apache-airflow-providers-mysql \
-    apache-airflow-providers-postgres
+    apache-airflow-providers-postgres \
+    pyspark
