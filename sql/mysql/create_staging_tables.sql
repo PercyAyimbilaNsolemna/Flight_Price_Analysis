@@ -3,7 +3,7 @@ CREATE TABLE IF NOT EXISTS flight_price_staging (
 
     batch_id VARCHAR(64) NOT NULL,
     ingestion_date DATE NOT NULL,
-    row_checksum CHAR(32) NOT NULL,
+    row_checksum CHAR(32) NOT NULL UNIQUE,
 
     airline VARCHAR(100) NOT NULL,
 
