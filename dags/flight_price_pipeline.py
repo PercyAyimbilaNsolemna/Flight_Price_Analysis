@@ -6,8 +6,7 @@ from datetime import datetime, timedelta
 from src.ingestion.csv_reader import ingest_csv
 from src.validation.schema_checks import run_schema_checks
 from src.spark.transformation_step.run_transformation import transformation_step
-# from src.validation.business_rules import validate_business_rules
-# from src.validation.quarantine import quarantine_records
+
 
 default_args = {
     "owner": "data-engineering",
