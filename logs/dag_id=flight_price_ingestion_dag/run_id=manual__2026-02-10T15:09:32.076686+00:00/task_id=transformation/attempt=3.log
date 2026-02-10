@@ -1,0 +1,57 @@
+[2026-02-10T15:45:46.460+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.transformation manual__2026-02-10T15:09:32.076686+00:00 [queued]>
+[2026-02-10T15:45:46.473+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.transformation manual__2026-02-10T15:09:32.076686+00:00 [queued]>
+[2026-02-10T15:45:46.474+0000] {taskinstance.py:2170} INFO - Starting attempt 3 of 3
+[2026-02-10T15:45:46.492+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): transformation> on 2026-02-10 15:09:32.076686+00:00
+[2026-02-10T15:45:46.498+0000] {standard_task_runner.py:60} INFO - Started process 613 to run task
+[2026-02-10T15:45:46.505+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'flight_price_ingestion_dag', 'transformation', 'manual__2026-02-10T15:09:32.076686+00:00', '--job-id', '183', '--raw', '--subdir', 'DAGS_FOLDER/flight_price_pipeline.py', '--cfg-path', '/tmp/tmp9mdtz31b']
+[2026-02-10T15:45:46.509+0000] {standard_task_runner.py:88} INFO - Job 183: Subtask transformation
+[2026-02-10T15:45:46.615+0000] {task_command.py:423} INFO - Running <TaskInstance: flight_price_ingestion_dag.transformation manual__2026-02-10T15:09:32.076686+00:00 [running]> on host 816bb75b4251
+[2026-02-10T15:45:46.853+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineering' AIRFLOW_CTX_DAG_ID='flight_price_ingestion_dag' AIRFLOW_CTX_TASK_ID='transformation' AIRFLOW_CTX_EXECUTION_DATE='2026-02-10T15:09:32.076686+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-10T15:09:32.076686+00:00'
+[2026-02-10T15:45:46.856+0000] {spark_session.py:16} INFO - ================== STARTING SPARK SESSION =================
+[2026-02-10T15:45:50.719+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-02-10T15:45:50.721+0000] {base.py:83} INFO - Using connection ID 'mysql_staging' for task execution.
+[2026-02-10T15:45:50.722+0000] {db.py:37} INFO - MySQL SQLAlchemy engine created successfully
+[2026-02-10T15:45:50.821+0000] {readers.py:30} INFO - Reading MySQL table flight_price_staging via JDBC
+[2026-02-10T15:45:53.167+0000] {logging_mixin.py:188} INFO - root
+ |-- id: long (nullable = true)
+ |-- batch_id: string (nullable = true)
+ |-- ingestion_date: date (nullable = true)
+ |-- row_checksum: string (nullable = true)
+ |-- airline: string (nullable = true)
+ |-- source_code: string (nullable = true)
+ |-- source_name: string (nullable = true)
+ |-- destination_code: string (nullable = true)
+ |-- destination_name: string (nullable = true)
+ |-- departure_datetime: timestamp (nullable = true)
+ |-- arrival_datetime: timestamp (nullable = true)
+ |-- duration_hours: decimal(5,2) (nullable = true)
+ |-- stopovers: string (nullable = true)
+ |-- aircraft_type: string (nullable = true)
+ |-- travel_class: string (nullable = true)
+ |-- booking_source: string (nullable = true)
+ |-- base_fare_bdt: decimal(10,2) (nullable = true)
+ |-- tax_surcharge_bdt: decimal(10,2) (nullable = true)
+ |-- total_fare_bdt: decimal(10,2) (nullable = true)
+ |-- seasonality: string (nullable = true)
+ |-- days_before_departure: integer (nullable = true)
+ |-- load_timestamp: timestamp (nullable = true)
+[2026-02-10T15:45:53.168+0000] {validation.py:28} INFO - Starting data validation pipeline
+[2026-02-10T15:45:53.170+0000] {validation.py:33} INFO - Validating required columns
+[2026-02-10T15:45:53.230+0000] {validation.py:36} ERROR - Missing required columns: {'tax_surcharge', 'base_fare', 'total_fare', 'destination', 'source'}
+[2026-02-10T15:45:53.233+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/src/spark/transformation_step/run_transformation.py", line 32, in transformation_step
+    valid_data = run_validation_pipeline(flight_data)
+  File "/opt/airflow/src/spark/validation/validation.py", line 37, in run_validation_pipeline
+    raise ValueError(f"Missing required columns: {missing_cols}")
+ValueError: Missing required columns: {'tax_surcharge', 'base_fare', 'total_fare', 'destination', 'source'}
+[2026-02-10T15:45:53.260+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=flight_price_ingestion_dag, task_id=transformation, execution_date=20260210T150932, start_date=20260210T154546, end_date=20260210T154553
+[2026-02-10T15:45:53.284+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 183 for task transformation (Missing required columns: {'tax_surcharge', 'base_fare', 'total_fare', 'destination', 'source'}; 613)
+[2026-02-10T15:45:53.332+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-02-10T15:45:53.401+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
