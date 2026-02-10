@@ -1,0 +1,206 @@
+2026-02-09 16:50:36,080 | INFO | src.ingestion.csv_reader | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-09T16:50:31.297463+00:00', 'ingestion_date': '2026-02-09', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-09 16:50:36,936 | INFO | src.ingestion.csv_reader | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-09T16:50:31.297463+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-09 16:52:27,949 | INFO | src.ingestion.csv_reader | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-09T16:50:31.297463+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-09 19:02:02,140 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-09T19:01:58.230253+00:00', 'ingestion_date': '2026-02-09', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-09 19:02:02,794 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-09T19:01:58.230253+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-09 19:02:02,796 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-09 19:02:02,805 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-09 19:02:02,817 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-09 19:02:02,857 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-09 19:02:02,859 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-09 19:02:06,905 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-09 19:03:30,251 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-09T19:03:27.399843+00:00', 'ingestion_date': '2026-02-09', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-09 19:03:30,755 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-09T19:03:27.399843+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-09 19:03:30,757 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-09 19:03:30,766 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-09 19:03:30,778 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-09 19:03:30,862 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-09 19:03:30,867 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-09 19:03:35,009 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-09 19:04:31,708 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-09T19:03:27.399843+00:00', 'rows_read': 57000, 'rows_inserted': 57000, 'rows_ignored': 0}
+2026-02-10 00:01:21,748 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'scheduled__2026-02-09T00:00:00+00:00', 'ingestion_date': '2026-02-09', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:01:22,350 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'scheduled__2026-02-09T00:00:00+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:01:22,355 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:01:22,377 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:01:22,405 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:01:22,506 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:01:22,510 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:01:26,446 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:01:28,386 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 00:02:33,804 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'scheduled__2026-02-09T00:00:00+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-10 00:03:00,459 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:02:57.301635+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:03:01,066 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:02:57.301635+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:03:01,068 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:03:01,083 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:03:01,098 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:03:01,146 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:03:01,148 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:03:04,032 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:03:05,278 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 00:04:06,760 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T00:02:57.301635+00:00', 'rows_read': 57000, 'rows_inserted': 57000, 'rows_ignored': 0}
+2026-02-10 00:27:45,381 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 00:27:45,383 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:27:40.983016+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:27:46,213 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:27:40.983016+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:27:46,215 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:27:46,227 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:27:46,242 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:27:46,289 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:27:46,293 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:27:51,751 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:27:52,304 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 00:32:54,747 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 00:32:54,749 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:27:40.983016+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:32:55,182 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:27:40.983016+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:32:55,184 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:32:55,193 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:32:55,204 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:32:55,249 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:32:55,252 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:33:00,822 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:33:00,961 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 00:47:17,295 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 00:47:17,301 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:27:40.983016+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:47:17,872 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:27:40.983016+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:47:17,873 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:47:17,888 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:47:17,906 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:47:17,974 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:47:17,978 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:47:24,285 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:47:24,915 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 00:48:31,516 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 00:48:31,518 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:48:28.704436+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:48:32,115 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:48:28.704436+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:48:32,116 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:48:32,125 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:48:32,136 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:48:32,178 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:48:32,182 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:48:36,850 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:48:36,994 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 00:52:54,769 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 00:52:54,771 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:48:28.704436+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:52:55,591 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:48:28.704436+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:52:55,596 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:52:55,618 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:52:55,640 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:52:55,727 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:52:55,729 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:53:02,910 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:53:02,988 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 00:54:32,311 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 00:54:32,313 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:54:28.491132+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:54:32,821 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:54:28.491132+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:54:32,824 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:54:32,841 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:54:32,862 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:54:32,961 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:54:32,970 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:54:38,527 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:54:38,845 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 00:59:40,595 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 00:59:40,597 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:54:28.491132+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 00:59:41,232 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:54:28.491132+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 00:59:41,234 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 00:59:41,242 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 00:59:41,254 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 00:59:41,297 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 00:59:41,300 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 00:59:46,392 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 00:59:46,486 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 01:04:48,440 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 01:04:48,442 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T00:54:28.491132+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 01:04:48,915 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T00:54:28.491132+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 01:04:48,923 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 01:04:48,932 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 01:04:48,943 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 01:04:48,982 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 01:04:48,986 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 01:04:55,187 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 01:04:55,274 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 01:23:14,798 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 01:23:14,799 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T01:23:11.608600+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 01:23:15,463 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T01:23:11.608600+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 01:23:15,464 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 01:23:15,473 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 01:23:15,481 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 01:23:15,522 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 01:23:15,525 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 01:23:22,016 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 01:23:22,354 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 01:23:27,439 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T01:23:11.608600+00:00', 'rows_read': 57000, 'rows_inserted': 57000, 'rows_ignored': 0}
+2026-02-10 01:24:22,468 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 01:24:22,469 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T01:24:19.319566+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 01:24:22,902 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T01:24:19.319566+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 01:24:22,903 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 01:24:22,911 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 01:24:22,922 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 01:24:22,960 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 01:24:22,963 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 01:24:28,548 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 01:24:28,871 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 01:24:35,071 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T01:24:19.319566+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-10 02:02:20,826 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 02:02:20,827 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T02:02:17.690762+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 02:02:21,327 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T02:02:17.690762+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 02:02:21,329 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 02:02:21,344 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 02:02:21,354 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 02:02:21,406 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 02:02:21,410 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 02:02:25,175 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 02:02:25,504 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 02:02:29,765 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T02:02:17.690762+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-10 10:58:03,438 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 10:58:03,439 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T10:58:00.884772+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 10:58:03,978 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T10:58:00.884772+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 10:58:03,982 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 10:58:04,018 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 10:58:04,069 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 10:58:04,157 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 10:58:04,162 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 10:58:08,039 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 10:58:08,370 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 10:58:15,580 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T10:58:00.884772+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-10 10:58:17,568 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 10:58:17,693 | INFO | schema-hecks | Table existence check passed
+2026-02-10 10:58:17,698 | INFO | schema-hecks | Required columns check passed
+2026-02-10 10:58:17,866 | INFO | schema-hecks | Row checksum uniqueness check passed
+2026-02-10 10:59:49,179 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 10:59:49,180 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T10:59:46.770597+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 10:59:49,503 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T10:59:46.770597+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 10:59:49,504 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 10:59:49,511 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 10:59:49,520 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 10:59:49,555 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 10:59:49,557 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 10:59:54,186 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 10:59:54,262 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 11:00:02,037 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T10:59:46.770597+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-10 11:00:38,086 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 11:00:38,087 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T11:00:36.090156+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 11:00:38,448 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T11:00:36.090156+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 11:00:38,450 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 11:00:38,458 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 11:00:38,466 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 11:00:38,505 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 11:00:38,507 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 11:00:43,130 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 11:00:43,215 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 11:00:49,216 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T11:00:36.090156+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-10 11:03:26,068 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-10 11:03:26,070 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T11:03:23.685386+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-10 11:03:26,529 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T11:03:23.685386+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-10 11:03:26,530 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-10 11:03:26,539 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-10 11:03:26,547 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-10 11:03:26,586 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-10 11:03:26,590 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-10 11:03:30,181 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 11:03:30,295 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-10 11:03:38,245 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T11:03:23.685386+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-10 11:03:40,455 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-10 11:03:40,555 | INFO | schema-hecks | Table existence check passed
+2026-02-10 11:03:40,559 | INFO | schema-hecks | Required columns check passed
+2026-02-10 11:03:40,678 | INFO | schema-hecks | Row checksum uniqueness check passed
+2026-02-10 11:03:40,680 | INFO | schema-hecks | All schema checks passed successfully

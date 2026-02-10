@@ -1,0 +1,182 @@
+[2026-02-10T10:55:13.540+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:55:13.543+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:55:13.546+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:55:13.545+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:55:15.154+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:55:15.149+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import validate_schema
+ImportError: cannot import name 'validate_schema' from 'src.validation.schema_checks' (/opt/airflow/src/validation/schema_checks.py)
+[2026-02-10T10:55:15.156+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:55:15.189+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.656 seconds
+[2026-02-10T10:55:45.752+0000] {processor.py:161} INFO - Started process (PID=183) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:55:45.754+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:55:45.761+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:55:45.758+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:55:46.255+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:55:46.252+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import validate_schema
+ImportError: cannot import name 'validate_schema' from 'src.validation.schema_checks' (/opt/airflow/src/validation/schema_checks.py)
+[2026-02-10T10:55:46.257+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:55:46.296+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.551 seconds
+[2026-02-10T10:56:16.903+0000] {processor.py:161} INFO - Started process (PID=194) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:56:16.904+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:56:16.905+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:56:16.905+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:56:17.248+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:56:17.245+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import validate_schema
+ImportError: cannot import name 'validate_schema' from 'src.validation.schema_checks' (/opt/airflow/src/validation/schema_checks.py)
+[2026-02-10T10:56:17.250+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:56:17.277+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.377 seconds
+[2026-02-10T10:56:47.609+0000] {processor.py:161} INFO - Started process (PID=205) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:56:47.610+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:56:47.611+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:56:47.611+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:56:47.988+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:56:47.983+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import validate_schema
+ImportError: cannot import name 'validate_schema' from 'src.validation.schema_checks' (/opt/airflow/src/validation/schema_checks.py)
+[2026-02-10T10:56:47.989+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:56:48.012+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.407 seconds
+[2026-02-10T10:57:18.309+0000] {processor.py:161} INFO - Started process (PID=216) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:18.310+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:57:18.311+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:57:18.311+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:18.701+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:57:18.696+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import validate_schema
+ImportError: cannot import name 'validate_schema' from 'src.validation.schema_checks' (/opt/airflow/src/validation/schema_checks.py)
+[2026-02-10T10:57:18.702+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:18.733+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.428 seconds
+[2026-02-10T10:57:41.287+0000] {processor.py:161} INFO - Started process (PID=222) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:41.289+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:57:41.291+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:57:41.291+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:41.693+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:57:41.690+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 36, in <module>
+    python_callable=validate_schema,
+NameError: name 'validate_schema' is not defined
+[2026-02-10T10:57:41.694+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:41.720+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.441 seconds
+[2026-02-10T10:57:49.879+0000] {processor.py:161} INFO - Started process (PID=233) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:49.880+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:57:49.881+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:57:49.881+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:50.439+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:57:50.737+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:57:50.737+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T10:57:50.766+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:57:50.766+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T10:57:50.804+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.762 seconds
+[2026-02-10T10:58:21.306+0000] {processor.py:161} INFO - Started process (PID=250) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:58:21.308+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:58:21.309+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:58:21.309+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:58:21.713+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:58:21.746+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:58:21.746+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T10:58:21.773+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:58:21.772+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T10:58:21.796+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.495 seconds
+[2026-02-10T10:58:52.078+0000] {processor.py:161} INFO - Started process (PID=261) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:58:52.079+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:58:52.080+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:58:52.080+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:58:52.455+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:58:52.488+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:58:52.487+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T10:58:52.516+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:58:52.515+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T10:58:52.538+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.465 seconds
+[2026-02-10T10:59:02.314+0000] {processor.py:161} INFO - Started process (PID=267) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:59:02.315+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:59:02.316+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:59:02.316+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:59:02.800+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:59:02.935+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:59:02.934+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T10:59:02.962+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:59:02.962+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T10:59:03.166+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.857 seconds
+[2026-02-10T10:59:33.685+0000] {processor.py:161} INFO - Started process (PID=278) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:59:33.686+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T10:59:33.688+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:59:33.688+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:59:34.108+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T10:59:34.151+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:59:34.150+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T10:59:34.180+0000] {logging_mixin.py:188} INFO - [2026-02-10T10:59:34.179+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T10:59:34.384+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.705 seconds
+[2026-02-10T11:00:04.978+0000] {processor.py:161} INFO - Started process (PID=295) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:00:04.981+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:00:04.983+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:00:04.982+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:00:05.612+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:00:05.648+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:00:05.647+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:00:05.678+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:00:05.678+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:00:05.710+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.742 seconds
+[2026-02-10T11:00:36.671+0000] {processor.py:161} INFO - Started process (PID=306) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:00:36.673+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:00:36.676+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:00:36.675+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:00:37.165+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:00:37.199+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:00:37.199+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:00:37.232+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:00:37.231+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:00:37.258+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.595 seconds
+[2026-02-10T11:01:07.783+0000] {processor.py:161} INFO - Started process (PID=323) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:01:07.785+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:01:07.786+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:01:07.786+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:01:08.199+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:01:08.269+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:01:08.268+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:01:08.299+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:01:08.299+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:01:08.324+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.546 seconds
+[2026-02-10T11:01:38.476+0000] {processor.py:161} INFO - Started process (PID=334) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:01:38.478+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:01:38.479+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:01:38.479+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:01:38.822+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:01:38.851+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:01:38.851+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:01:38.878+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:01:38.878+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:01:38.902+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.431 seconds
+[2026-02-10T11:02:09.205+0000] {processor.py:161} INFO - Started process (PID=345) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:02:09.207+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:02:09.208+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:02:09.208+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:02:09.579+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:02:09.617+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:02:09.617+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:02:09.646+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:02:09.645+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:02:09.677+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.476 seconds
+[2026-02-10T11:02:39.821+0000] {processor.py:161} INFO - Started process (PID=356) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:02:39.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:02:39.824+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:02:39.823+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:02:40.211+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:02:40.245+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:02:40.244+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:02:40.275+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:02:40.275+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:02:40.300+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.484 seconds
+[2026-02-10T11:03:10.510+0000] {processor.py:161} INFO - Started process (PID=367) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:03:10.512+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:03:10.513+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:03:10.512+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:03:10.864+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:03:10.897+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:03:10.896+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:03:10.924+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:03:10.924+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:03:10.953+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.446 seconds
+[2026-02-10T11:03:41.141+0000] {processor.py:161} INFO - Started process (PID=384) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:03:41.143+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:03:41.144+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:03:41.144+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:03:41.554+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:03:41.590+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:03:41.589+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:03:41.619+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:03:41.619+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:03:41.644+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.508 seconds
+[2026-02-10T11:04:11.733+0000] {processor.py:161} INFO - Started process (PID=395) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:04:11.734+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T11:04:11.735+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:04:11.735+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:04:12.169+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T11:04:12.214+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:04:12.213+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T11:04:12.251+0000] {logging_mixin.py:188} INFO - [2026-02-10T11:04:12.250+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T11:04:12.287+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 0.558 seconds
