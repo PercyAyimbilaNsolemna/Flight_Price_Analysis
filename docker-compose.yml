@@ -2,8 +2,16 @@
 x-airflow-common: &airflow-common
   build: .
   environment:
+    PYTHONPATH: /opt/airflow
+    
     AIRFLOW__CORE__EXECUTOR: LocalExecutor
     AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+      # ----------- STAGING (MySQL) -----------
+    AIRFLOW_CONN_MYSQL_STAGING: mysql+mysqlconnector://airflow:airflow@mysql:3306/flight_staging
+
+  # ----------- ANALYTICS (Postgres) -------
+    #AIRFLOW_CONN_POSTGRES_ANALYTICS: postgresql+psycopg2://airflow:airflow@postgres:5432/analytics
+
     AIRFLOW__CORE__FERNET_KEY: ""
     AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
     AIRFLOW__CORE__LOAD_EXAMPLES: "false"
@@ -42,6 +50,7 @@ services:
       - "3307:3306"
     volumes:
       - mysql-db-volume:/var/lib/mysql
+      - ./sql/mysql/conf.d:/etc/mysql/conf.d
 
   airflow-webserver:
     <<: *airflow-common
