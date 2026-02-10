@@ -5,6 +5,7 @@ from datetime import datetime, timedelta
 
 from src.ingestion.csv_reader import ingest_csv
 from src.validation.schema_checks import run_schema_checks
+from src.spark.transformation_step.run_transformation import transformation_step
 # from src.validation.business_rules import validate_business_rules
 # from src.validation.quarantine import quarantine_records
 
@@ -36,10 +37,10 @@ with DAG(
         python_callable=run_schema_checks
     )
 
-    # validate_business_rules_task = PythonOperator(
-    #     task_id="validate_business_rules",
-    #     python_callable=validate_business_rules
-    # )
+    transformation = PythonOperator(
+        task_id="transformation",
+        python_callable=transformation_step
+    )
 
     # quarantine = PythonOperator(
     #     task_id="quarantine_bad_records",
@@ -48,7 +49,8 @@ with DAG(
 
     end = EmptyOperator(task_id="end")
 
-    start >> ingest >> validate_schema_task >> end
+    # start >> transformation >> end
+    start >> ingest >> validate_schema_task >> transformation >> end
 
     # start >> create_staging_tables >> ingest
     # ingest >> validate_schema_task >> validate_business_rules_task >> quarantine >> end
