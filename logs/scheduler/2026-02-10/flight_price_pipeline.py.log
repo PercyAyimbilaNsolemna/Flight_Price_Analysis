@@ -2902,3 +2902,156 @@ ModuleNotFoundError: No module named 'pyspark'
 [2026-02-10T18:26:44.113+0000] {logging_mixin.py:188} INFO - [2026-02-10T18:26:44.112+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-02-10T18:26:44.174+0000] {logging_mixin.py:188} INFO - [2026-02-10T18:26:44.173+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
 [2026-02-10T18:26:44.233+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 2.701 seconds
+[2026-02-10T19:06:53.446+0000] {processor.py:161} INFO - Started process (PID=166) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:06:53.451+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:06:53.454+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:06:53.453+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:06:54.656+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:06:54.648+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:06:54.659+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:06:54.709+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.273 seconds
+[2026-02-10T19:07:25.323+0000] {processor.py:161} INFO - Started process (PID=180) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:07:25.330+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:07:25.337+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:25.335+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:07:26.841+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:26.804+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:07:26.850+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:07:26.958+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.659 seconds
+[2026-02-10T19:07:57.512+0000] {processor.py:161} INFO - Started process (PID=193) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:07:57.519+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:07:57.524+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:57.522+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:07:58.825+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:58.800+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:07:58.832+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:07:58.952+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.460 seconds
+[2026-02-10T19:08:29.750+0000] {processor.py:161} INFO - Started process (PID=204) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:08:29.753+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:08:29.757+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:08:29.756+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:08:31.181+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:08:31.152+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:08:31.185+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:08:31.270+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.533 seconds
+[2026-02-10T19:09:01.511+0000] {processor.py:161} INFO - Started process (PID=215) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:09:01.516+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:09:01.523+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:09:01.521+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:09:02.810+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:09:02.792+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:09:02.818+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:09:02.936+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.440 seconds
+[2026-02-10T19:09:33.387+0000] {processor.py:161} INFO - Started process (PID=226) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:09:33.392+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:09:33.396+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:09:33.395+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:09:34.356+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:09:34.340+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:09:34.361+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:09:34.430+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.064 seconds
+[2026-02-10T19:10:05.173+0000] {processor.py:161} INFO - Started process (PID=237) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:10:05.179+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:10:05.183+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:05.182+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:10:06.298+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:06.279+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:10:06.303+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:10:06.390+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.232 seconds
+[2026-02-10T19:10:37.350+0000] {processor.py:161} INFO - Started process (PID=248) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:10:37.356+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:10:37.361+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:37.360+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:10:38.588+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:38.572+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:10:38.593+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:10:38.662+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.331 seconds
+[2026-02-10T19:11:09.550+0000] {processor.py:161} INFO - Started process (PID=259) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:11:09.554+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:11:09.558+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:09.556+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:11:10.853+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:10.831+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:11:10.866+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:11:10.993+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.455 seconds
+[2026-02-10T19:11:41.622+0000] {processor.py:161} INFO - Started process (PID=270) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:11:41.625+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:11:41.627+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:41.627+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:11:43.079+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:43.071+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/flight_price_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flight_price_pipeline.py", line 7, in <module>
+    from src.validation.schema_checks import run_schema_checks
+ModuleNotFoundError: No module named 'src.validation'
+[2026-02-10T19:11:43.081+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:11:43.130+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 1.516 seconds
+[2026-02-10T19:15:23.343+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:15:23.346+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/flight_price_pipeline.py for tasks to queue
+[2026-02-10T19:15:23.349+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:23.348+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:15:24.971+0000] {logging_mixin.py:188} WARNING - 2026-02-10 19:15:24,970 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
+[2026-02-10T19:15:24.973+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:24.970+0000] {validation.py:13} INFO - ================== STARTING DATA VALIDATION ===================
+[2026-02-10T19:15:25.061+0000] {logging_mixin.py:188} WARNING - 2026-02-10 19:15:25,060 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
+[2026-02-10T19:15:25.062+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:25.060+0000] {transforms.py:11} INFO - ================== STARTING DATA TRANSFORMATION ===================
+[2026-02-10T19:15:25.144+0000] {logging_mixin.py:188} WARNING - 2026-02-10 19:15:25,143 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
+[2026-02-10T19:15:25.145+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:25.143+0000] {kpis.py:12} INFO - ================== STARTING KPI IMPLEMENTATION ===================
+[2026-02-10T19:15:25.190+0000] {processor.py:840} INFO - DAG(s) 'flight_price_ingestion_dag' retrieved from /opt/airflow/dags/flight_price_pipeline.py
+[2026-02-10T19:15:25.245+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:25.244+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:15:25.302+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:25.301+0000] {dag.py:3823} INFO - Setting next_dagrun for flight_price_ingestion_dag to 2026-02-10 00:00:00+00:00, run_after=2026-02-11 00:00:00+00:00
+[2026-02-10T19:15:25.362+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/flight_price_pipeline.py took 2.032 seconds

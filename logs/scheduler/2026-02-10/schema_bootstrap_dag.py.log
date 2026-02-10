@@ -1580,3 +1580,80 @@
 [2026-02-10T18:26:34.189+0000] {logging_mixin.py:188} INFO - [2026-02-10T18:26:34.189+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-02-10T18:26:34.227+0000] {logging_mixin.py:188} INFO - [2026-02-10T18:26:34.226+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
 [2026-02-10T18:26:34.302+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.293 seconds
+[2026-02-10T19:06:53.535+0000] {processor.py:161} INFO - Started process (PID=169) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:06:53.538+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:06:53.541+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:06:53.540+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:06:53.640+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:06:53.724+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:06:53.724+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:06:53.760+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:06:53.760+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:06:53.808+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.284 seconds
+[2026-02-10T19:07:24.244+0000] {processor.py:161} INFO - Started process (PID=177) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:07:24.251+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:07:24.257+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:24.255+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:07:24.480+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:07:25.051+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:25.050+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:07:25.108+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:25.107+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:07:25.214+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.998 seconds
+[2026-02-10T19:07:55.725+0000] {processor.py:161} INFO - Started process (PID=188) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:07:55.731+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:07:55.736+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:55.734+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:07:55.954+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:07:56.145+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:56.144+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:07:56.216+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:07:56.215+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:07:56.333+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.625 seconds
+[2026-02-10T19:08:26.836+0000] {processor.py:161} INFO - Started process (PID=199) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:08:26.843+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:08:26.850+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:08:26.848+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:08:27.090+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:08:27.281+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:08:27.280+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:08:27.359+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:08:27.358+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:08:27.460+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.649 seconds
+[2026-02-10T19:08:57.931+0000] {processor.py:161} INFO - Started process (PID=210) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:08:57.935+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:08:57.938+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:08:57.937+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:08:58.031+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:08:58.100+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:08:58.099+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:08:58.193+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:08:58.192+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:08:58.343+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.423 seconds
+[2026-02-10T19:09:28.718+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:09:28.729+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:09:28.735+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:09:28.733+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:09:28.928+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:09:29.075+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:09:29.075+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:09:29.114+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:09:29.114+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:09:29.177+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.481 seconds
+[2026-02-10T19:10:00.005+0000] {processor.py:161} INFO - Started process (PID=232) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:10:00.009+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:10:00.017+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:00.015+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:10:00.144+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:10:00.232+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:00.231+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:10:00.277+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:00.276+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:10:00.337+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.343 seconds
+[2026-02-10T19:10:30.809+0000] {processor.py:161} INFO - Started process (PID=243) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:10:30.814+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:10:30.818+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:30.817+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:10:31.160+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:10:31.224+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:31.223+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:10:31.253+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:10:31.252+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:10:31.321+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.525 seconds
+[2026-02-10T19:11:02.154+0000] {processor.py:161} INFO - Started process (PID=254) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:11:02.163+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:11:02.169+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:02.167+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:11:02.409+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:11:02.476+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:02.476+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:11:02.506+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:02.505+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:11:02.550+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.423 seconds
+[2026-02-10T19:11:32.794+0000] {processor.py:161} INFO - Started process (PID=265) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:11:32.799+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:11:32.806+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:32.804+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:11:33.142+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:11:33.334+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:33.334+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:11:33.388+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:11:33.387+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:11:33.451+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.677 seconds
+[2026-02-10T19:15:23.401+0000] {processor.py:161} INFO - Started process (PID=170) to work on /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:15:23.405+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/schema_bootstrap_dag.py for tasks to queue
+[2026-02-10T19:15:23.408+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:23.407+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:15:23.495+0000] {processor.py:840} INFO - DAG(s) 'schema_bootstrap_dag' retrieved from /opt/airflow/dags/schema_bootstrap_dag.py
+[2026-02-10T19:15:23.587+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:23.587+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-10T19:15:23.619+0000] {logging_mixin.py:188} INFO - [2026-02-10T19:15:23.619+0000] {dag.py:3823} INFO - Setting next_dagrun for schema_bootstrap_dag to None, run_after=None
+[2026-02-10T19:15:23.671+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/schema_bootstrap_dag.py took 0.279 seconds

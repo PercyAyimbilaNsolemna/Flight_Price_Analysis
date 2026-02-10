@@ -2088,3 +2088,114 @@ File Path                                   PID    Runtime      # DAGs    # Erro
 /opt/airflow/dags/schema_bootstrap_dag.py                            1           0  0.44s           2026-02-10T18:26:34
 ================================================================================
 [2026-02-10T18:26:57.387+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-02-10T19:06:53.187+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-02-10T19:06:53.188+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-02-10T19:06:53.189+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-10T19:06:53.191+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T19:06:53.268+0000] {manager.py:741} INFO - There are 2 files in /opt/airflow/dags
+[2026-02-10T19:06:53.603+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/flight_price_pipeline.py    166  0.20s             0           0
+/opt/airflow/dags/schema_bootstrap_dag.py     169  0.12s             0           0
+================================================================================
+[2026-02-10T19:07:24.139+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.34s           2026-02-10T19:06:54
+/opt/airflow/dags/schema_bootstrap_dag.py     177  0.02s             1           0  0.35s           2026-02-10T19:06:53
+================================================================================
+[2026-02-10T19:07:54.552+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.78s           2026-02-10T19:07:26
+/opt/airflow/dags/schema_bootstrap_dag.py                            1           0  1.16s           2026-02-10T19:07:25
+================================================================================
+[2026-02-10T19:08:24.617+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.59s           2026-02-10T19:07:59
+/opt/airflow/dags/schema_bootstrap_dag.py                            1           0  0.75s           2026-02-10T19:07:56
+================================================================================
+[2026-02-10T19:08:54.785+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.71s           2026-02-10T19:08:31
+/opt/airflow/dags/schema_bootstrap_dag.py                            1           0  0.80s           2026-02-10T19:08:27
+================================================================================
+[2026-02-10T19:09:24.917+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.60s           2026-02-10T19:09:03
+/opt/airflow/dags/schema_bootstrap_dag.py                            1           0  0.52s           2026-02-10T19:08:58
+================================================================================
+[2026-02-10T19:09:55.784+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.19s           2026-02-10T19:09:34
+/opt/airflow/dags/schema_bootstrap_dag.py                            1           0  0.62s           2026-02-10T19:09:29
+================================================================================
+[2026-02-10T19:10:25.919+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.35s           2026-02-10T19:10:06
+/opt/airflow/dags/schema_bootstrap_dag.py                            1           0  0.47s           2026-02-10T19:10:00
+================================================================================
+[2026-02-10T19:10:56.213+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.46s           2026-02-10T19:10:38
+/opt/airflow/dags/schema_bootstrap_dag.py                            1           0  0.62s           2026-02-10T19:10:31
+================================================================================
+[2026-02-10T19:11:26.491+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/flight_price_pipeline.py                           0           1  1.58s           2026-02-10T19:11:11
+/opt/airflow/dags/schema_bootstrap_dag.py                            1           0  0.56s           2026-02-10T19:11:02
+================================================================================
+[2026-02-10T19:11:51.896+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-02-10T19:15:23.071+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-02-10T19:15:23.072+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-02-10T19:15:23.073+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-10T19:15:23.074+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T19:15:23.155+0000] {manager.py:741} INFO - There are 2 files in /opt/airflow/dags
+[2026-02-10T19:15:23.466+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/flight_price_pipeline.py    167  0.17s             0           0
+/opt/airflow/dags/schema_bootstrap_dag.py     170  0.11s             0           0
+================================================================================
+[2026-02-10T19:15:52.138+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
