@@ -15,11 +15,9 @@ with DAG(
     dag_id="schema_bootstrap_dag",
     default_args=default_args,
     description="Bootstrap schemas and tables for Flight Price Analytics platform",
-    start_date=datetime(2024, 1, 1),
     schedule_interval=None,
     catchup=False,
-    is_paused_upon_creation=True,
-    tags=["schema", "bootstrap", "infrastructure"],
+    tags=["start", "mysql_table_bootstrap", "postgres_table_bootstrap", "end"],
     template_searchpath="/opt/airflow/sql",
 ) as dag:
 
