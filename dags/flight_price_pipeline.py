@@ -9,19 +9,19 @@ from src.spark.transformation_step.run_transformation import transformation_step
 
 
 default_args = {
-    "owner": "data-engineering",
-    "depends_on_past": False,
-    "retries": 2,
-    "retry_delay": timedelta(minutes=5),
+    "owner": "airflow",
+    "depends_on_past": False
+    # "retries": 2,
+    # "retry_delay": timedelta(minutes=5),
 }
 
 with DAG(
     dag_id="flight_price_ingestion_dag",
     default_args=default_args,
     start_date=datetime(2025, 1, 1),
-    schedule_interval="@daily",
+    schedule_interval="@once",
     catchup=False,
-    tags=["flight", "ingestion", "staging"],
+    tags=["ingestion", "schema_validation", "transformation_and_loading"],
 ) as dag:
 
     start = EmptyOperator(task_id="start")
@@ -37,19 +37,13 @@ with DAG(
     )
 
     transformation = PythonOperator(
-        task_id="transformation",
+        task_id="transformation_and_loading",
         python_callable=transformation_step
     )
 
-    # quarantine = PythonOperator(
-    #     task_id="quarantine_bad_records",
-    #     python_callable=quarantine_records
-    # )
-
     end = EmptyOperator(task_id="end")
 
-    # start >> transformation >> end
+   
     start >> ingest >> validate_schema_task >> transformation >> end
 
-    # start >> create_staging_tables >> ingest
-    # ingest >> validate_schema_task >> validate_business_rules_task >> quarantine >> end
+    
