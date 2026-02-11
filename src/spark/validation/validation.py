@@ -10,8 +10,6 @@ from src.utils.logging import get_logger
 
 logger = get_logger(name="data-validation")
 
-logger.info("================== STARTING DATA VALIDATION ===================")
-
 
 def run_validation_pipeline(
     df: DataFrame,
@@ -24,6 +22,8 @@ def run_validation_pipeline(
     - Writes quarantine records to disk
     - Returns clean DataFrame
     """
+
+    logger.info("================== STARTING DATA VALIDATION ===================")
 
     logger.info("Starting data validation pipeline")
 
