@@ -1,91 +1,64 @@
-2026-02-10 18:21:44,874 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:21:44,990 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:21:45,068 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:21:52,592 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:21:52,685 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:21:52,765 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:21:54,531 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
-2026-02-10 18:21:54,540 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-10T18:21:48.579105+00:00', 'ingestion_date': '2026-02-10', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
-2026-02-10 18:21:55,535 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-10T18:21:48.579105+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
-2026-02-10 18:21:55,537 | INFO | ingest-csv-to-mysql | Renaming columns
-2026-02-10 18:21:55,551 | INFO | ingest-csv-to-mysql | Extracting columns
-2026-02-10 18:21:55,569 | INFO | ingest-csv-to-mysql | Parsing datetime
-2026-02-10 18:21:55,648 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
-2026-02-10 18:21:55,653 | INFO | ingest-csv-to-mysql | Computing row checksum
-2026-02-10 18:22:08,397 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
-2026-02-10 18:22:08,679 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
-2026-02-10 18:22:15,791 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-10T18:21:48.579105+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
-2026-02-10 18:22:17,378 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:22:17,442 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:22:17,522 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:22:17,632 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:22:17,734 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:22:17,827 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:22:19,346 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
-2026-02-10 18:22:19,665 | INFO | schema-hecks | Table existence check passed
-2026-02-10 18:22:19,671 | INFO | schema-hecks | Required columns check passed
-2026-02-10 18:22:19,953 | INFO | schema-hecks | Row checksum uniqueness check passed
-2026-02-10 18:22:19,971 | INFO | schema-hecks | All schema checks passed successfully
-2026-02-10 18:22:22,614 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:22:22,763 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:22:22,939 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:22:24,251 | INFO | Transformation | ===== TRANSFORMATION STEP STARTED =====
-2026-02-10 18:22:24,253 | INFO | spark-session | ================== STARTING SPARK SESSION =================
-2026-02-10 18:22:32,811 | INFO | Transformation | Reading staging data from MySQL
-2026-02-10 18:22:32,822 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
-2026-02-10 18:22:33,043 | INFO | mysql-reader | Reading MySQL table flight_price_staging via JDBC
-2026-02-10 18:22:44,055 | INFO | Transformation | Transforming data
-2026-02-10 18:22:44,059 | INFO | data-transformation | Starting data transformation step
-2026-02-10 18:22:44,063 | INFO | data-transformation | Normalizing categorical columns
-2026-02-10 18:22:44,434 | INFO | data-transformation | Casting numeric columns
-2026-02-10 18:22:44,596 | INFO | data-transformation | Ensuring total_fare correctness
-2026-02-10 18:22:44,721 | INFO | data-transformation | Applying season classification
-2026-02-10 18:22:44,874 | INFO | data-transformation | Data transformation completed successfully
-2026-02-10 18:22:44,876 | INFO | Transformation | Running validation pipeline
-2026-02-10 18:22:44,893 | INFO | data-validation | Starting data validation pipeline
-2026-02-10 18:22:44,895 | INFO | data-validation | Validating required columns
-2026-02-10 18:22:44,902 | INFO | data-validation | Schema validation passed
-2026-02-10 18:22:44,908 | INFO | data-validation | Applying validation rules
-2026-02-10 18:22:47,530 | INFO | data-validation | Total records received: 57000
-2026-02-10 18:22:50,687 | INFO | data-validation | Valid records: 57000
-2026-02-10 18:22:50,692 | WARNING | data-validation | Quarantined records: 0
-2026-02-10 18:22:50,696 | INFO | data-validation | No quarantine records found
-2026-02-10 18:22:50,700 | INFO | data-validation | Data validation pipeline completed successfully
-2026-02-10 18:22:51,137 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:22:51,227 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:22:51,325 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:22:51,589 | INFO | Transformation | Valid records: 57000
-2026-02-10 18:22:51,592 | INFO | Transformation | Computing KPIs
-2026-02-10 18:22:51,601 | INFO | kpis | Computing KPI: Average Fare by Airline
-2026-02-10 18:22:51,736 | INFO | kpis | Computing KPI: Booking Count by Airline
-2026-02-10 18:22:51,873 | INFO | kpis | Computing KPI: Most Popular Routes
-2026-02-10 18:22:51,992 | INFO | kpis | Computing KPI: Seasonal Fare Variation
-2026-02-10 18:22:52,123 | INFO | Transformation | Transformation step completed successfully
-2026-02-10 18:22:53,036 | INFO | Transformation | Spark session stopped
-2026-02-10 18:23:24,136 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:23:24,240 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:23:24,351 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:23:57,263 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:23:57,399 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:23:57,609 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:24:31,127 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:24:31,255 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:24:31,392 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:25:04,440 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:25:04,578 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:25:04,769 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:25:37,244 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:25:37,327 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:25:37,478 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:26:10,742 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:26:10,924 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:26:11,124 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 18:26:43,239 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 18:26:43,398 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 18:26:43,598 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 19:15:18,586 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 19:15:18,675 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 19:15:18,772 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
-2026-02-10 19:15:24,970 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
-2026-02-10 19:15:25,060 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
-2026-02-10 19:15:25,143 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
+2026-02-11 13:10:04,507 | INFO | ingest-csv-to-mysql | CSV Ingestion to MySQL Started Successfully
+2026-02-11 13:10:04,509 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-11T13:10:01.186056+00:00', 'ingestion_date': '2026-02-11', 'csv_path': '/opt/airflow/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+2026-02-11 13:10:04,832 | INFO | ingest-csv-to-mysql | {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-11T13:10:01.186056+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+2026-02-11 13:10:04,838 | INFO | ingest-csv-to-mysql | Renaming columns
+2026-02-11 13:10:04,848 | INFO | ingest-csv-to-mysql | Extracting columns
+2026-02-11 13:10:04,858 | INFO | ingest-csv-to-mysql | Parsing datetime
+2026-02-11 13:10:04,894 | INFO | ingest-csv-to-mysql | Adding batch_id and ingestion date
+2026-02-11 13:10:04,896 | INFO | ingest-csv-to-mysql | Computing row checksum
+2026-02-11 13:10:12,352 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-11 13:10:12,449 | INFO | ingest-csv-to-mysql | Ingesting data to mysql
+2026-02-11 13:10:18,176 | INFO | ingest-csv-to-mysql | {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-11T13:10:01.186056+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+2026-02-11 13:10:20,435 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-11 13:10:20,576 | INFO | schema-hecks | Table existence check passed
+2026-02-11 13:10:20,582 | INFO | schema-hecks | Required columns check passed
+2026-02-11 13:10:20,766 | INFO | schema-hecks | Row checksum uniqueness check passed
+2026-02-11 13:10:20,770 | INFO | schema-hecks | All schema checks passed successfully
+2026-02-11 13:10:23,209 | INFO | Transformation | ===== TRANSFORMATION STEP STARTED =====
+2026-02-11 13:10:23,210 | INFO | spark-session | ================== STARTING SPARK SESSION =================
+2026-02-11 13:10:28,681 | INFO | Transformation | Reading staging data from MySQL
+2026-02-11 13:10:28,690 | INFO | Setup database | MySQL SQLAlchemy engine created successfully
+2026-02-11 13:10:28,977 | INFO | mysql-reader | Reading MySQL table flight_price_staging via JDBC
+2026-02-11 13:10:34,535 | INFO | Transformation | Transforming data
+2026-02-11 13:10:34,537 | INFO | data-transformation | ================== STARTING DATA TRANSFORMATION ===================
+2026-02-11 13:10:34,539 | INFO | data-transformation | Starting data transformation step
+2026-02-11 13:10:34,541 | INFO | data-transformation | Normalizing categorical columns
+2026-02-11 13:10:34,781 | INFO | data-transformation | Casting numeric columns
+2026-02-11 13:10:34,980 | INFO | data-transformation | Ensuring total_fare correctness
+2026-02-11 13:10:35,085 | INFO | data-transformation | Applying season classification
+2026-02-11 13:10:35,183 | INFO | data-transformation | Data transformation completed successfully
+2026-02-11 13:10:35,185 | INFO | Transformation | Running validation pipeline
+2026-02-11 13:10:35,188 | INFO | data-validation | ================== STARTING DATA VALIDATION ===================
+2026-02-11 13:10:35,191 | INFO | data-validation | Starting data validation pipeline
+2026-02-11 13:10:35,198 | INFO | data-validation | Validating required columns
+2026-02-11 13:10:35,205 | INFO | data-validation | Schema validation passed
+2026-02-11 13:10:35,207 | INFO | data-validation | Applying validation rules
+2026-02-11 13:10:36,198 | INFO | data-validation | Total records received: 57000
+2026-02-11 13:10:38,698 | INFO | data-validation | Valid records: 57000
+2026-02-11 13:10:38,703 | WARNING | data-validation | Quarantined records: 0
+2026-02-11 13:10:38,705 | INFO | data-validation | No quarantine records found
+2026-02-11 13:10:38,706 | INFO | data-validation | Data validation pipeline completed successfully
+2026-02-11 13:10:39,189 | INFO | Transformation | Valid records: 57000
+2026-02-11 13:10:39,191 | INFO | Transformation | Computing KPIs
+2026-02-11 13:10:39,533 | INFO | kpis | ================== STARTING KPI IMPLEMENTATION ===================
+2026-02-11 13:10:39,538 | INFO | kpis | Computing KPI: Average Fare by Airline
+2026-02-11 13:10:39,770 | INFO | kpis | Computing KPI: Booking Count by Airline
+2026-02-11 13:10:39,979 | INFO | kpis | Computing KPI: Most Popular Routes
+2026-02-11 13:10:40,177 | INFO | kpis | Computing KPI: Seasonal Fare Variation
+2026-02-11 13:10:40,448 | INFO | Transformation | Transformation step completed successfully
+2026-02-11 13:10:40,488 | INFO | Setup database | Postgresql engine created successfully
+2026-02-11 13:10:40,516 | INFO | src.spark.loaders.loaders | Deleting existing records from analytics.avg_fare_by_airline for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+2026-02-11 13:10:43,779 | INFO | src.spark.loaders.loaders | Loaded avg_fare_by_airline successfully
+2026-02-11 13:10:43,802 | INFO | Setup database | Postgresql engine created successfully
+2026-02-11 13:10:43,823 | INFO | src.spark.loaders.loaders | Deleting existing records from analytics.booking_count_by_airline for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+2026-02-11 13:10:44,925 | INFO | src.spark.loaders.loaders | Loaded booking_count_by_airline successfully
+2026-02-11 13:10:44,960 | INFO | Setup database | Postgresql engine created successfully
+2026-02-11 13:10:44,987 | INFO | src.spark.loaders.loaders | Deleting existing records from analytics.popular_routes for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+2026-02-11 13:10:46,079 | INFO | src.spark.loaders.loaders | Loaded popular_routes successfully
+2026-02-11 13:10:46,106 | INFO | Setup database | Postgresql engine created successfully
+2026-02-11 13:10:46,144 | INFO | src.spark.loaders.loaders | Deleting existing records from analytics.seasonal_fare_stats for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+2026-02-11 13:10:47,259 | INFO | src.spark.loaders.loaders | Loaded seasonal_fare_stats successfully
+2026-02-11 13:10:47,284 | INFO | Setup database | Postgresql engine created successfully
+2026-02-11 13:10:47,315 | INFO | src.spark.loaders.loaders | Deleting existing records from analytics.flight_prices for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+2026-02-11 13:10:51,853 | INFO | src.spark.loaders.loaders | Loaded flight_prices successfully
+2026-02-11 13:10:52,341 | INFO | Transformation | Spark session stopped
