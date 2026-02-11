@@ -8,7 +8,7 @@ from src.utils.logging import get_logger
 
 logger = get_logger(name="data-transformation")
 
-logger.info("================== STARTING DATA TRANSFORMATION ===================")
+
 
 
 def transform_flight_data(df: DataFrame) -> DataFrame:
@@ -16,6 +16,8 @@ def transform_flight_data(df: DataFrame) -> DataFrame:
     Applies business transformations to validated flight data.
     Returns enriched Spark DataFrame.
     """
+
+    logger.info("================== STARTING DATA TRANSFORMATION ===================")
 
     logger.info("Starting data transformation step")
 
