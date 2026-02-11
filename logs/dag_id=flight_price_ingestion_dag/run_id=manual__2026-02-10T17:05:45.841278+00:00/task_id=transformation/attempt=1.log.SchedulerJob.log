@@ -1,1 +1,0 @@
-[2026-02-10T17:05:48.943+0000] {scheduler_job_runner.py:781} ERROR - Executor reports task instance <TaskInstance: flight_price_ingestion_dag.transformation manual__2026-02-10T17:05:45.841278+00:00 [queued]> finished (success) although the task says it's queued. (Info: None) Was the task killed externally?

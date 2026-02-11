@@ -1,0 +1,73 @@
+[2026-02-11T12:36:27.843+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.transformation manual__2026-02-11T12:36:13.348918+00:00 [queued]>
+[2026-02-11T12:36:27.854+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.transformation manual__2026-02-11T12:36:13.348918+00:00 [queued]>
+[2026-02-11T12:36:27.855+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-11T12:36:27.871+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): transformation> on 2026-02-11 12:36:13.348918+00:00
+[2026-02-11T12:36:27.876+0000] {standard_task_runner.py:60} INFO - Started process 626 to run task
+[2026-02-11T12:36:27.879+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'flight_price_ingestion_dag', 'transformation', 'manual__2026-02-11T12:36:13.348918+00:00', '--job-id', '354', '--raw', '--subdir', 'DAGS_FOLDER/flight_price_pipeline.py', '--cfg-path', '/tmp/tmp5r3dsc9c']
+[2026-02-11T12:36:27.883+0000] {standard_task_runner.py:88} INFO - Job 354: Subtask transformation
+[2026-02-11T12:36:27.963+0000] {task_command.py:423} INFO - Running <TaskInstance: flight_price_ingestion_dag.transformation manual__2026-02-11T12:36:13.348918+00:00 [running]> on host 529270e28186
+[2026-02-11T12:36:28.078+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineering' AIRFLOW_CTX_DAG_ID='flight_price_ingestion_dag' AIRFLOW_CTX_TASK_ID='transformation' AIRFLOW_CTX_EXECUTION_DATE='2026-02-11T12:36:13.348918+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-11T12:36:13.348918+00:00'
+[2026-02-11T12:36:28.079+0000] {run_transformation.py:19} INFO - ===== TRANSFORMATION STEP STARTED =====
+[2026-02-11T12:36:28.080+0000] {spark_session.py:16} INFO - ================== STARTING SPARK SESSION =================
+[2026-02-11T12:36:33.025+0000] {run_transformation.py:25} INFO - Reading staging data from MySQL
+[2026-02-11T12:36:33.028+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-02-11T12:36:33.030+0000] {base.py:83} INFO - Using connection ID 'mysql_staging' for task execution.
+[2026-02-11T12:36:33.032+0000] {db.py:37} INFO - MySQL SQLAlchemy engine created successfully
+[2026-02-11T12:36:33.205+0000] {readers.py:31} INFO - Reading MySQL table flight_price_staging via JDBC
+[2026-02-11T12:36:38.752+0000] {run_transformation.py:31} INFO - Transforming data
+[2026-02-11T12:36:38.754+0000] {transforms.py:20} INFO - ================== STARTING DATA TRANSFORMATION ===================
+[2026-02-11T12:36:38.756+0000] {transforms.py:22} INFO - Starting data transformation step
+[2026-02-11T12:36:38.757+0000] {transforms.py:27} INFO - Normalizing categorical columns
+[2026-02-11T12:36:38.949+0000] {transforms.py:40} INFO - Casting numeric columns
+[2026-02-11T12:36:39.077+0000] {transforms.py:52} INFO - Ensuring total_fare correctness
+[2026-02-11T12:36:39.197+0000] {transforms.py:66} INFO - Applying season classification
+[2026-02-11T12:36:39.296+0000] {transforms.py:77} INFO - Data transformation completed successfully
+[2026-02-11T12:36:39.298+0000] {run_transformation.py:34} INFO - Running validation pipeline
+[2026-02-11T12:36:39.302+0000] {validation.py:26} INFO - ================== STARTING DATA VALIDATION ===================
+[2026-02-11T12:36:39.304+0000] {validation.py:28} INFO - Starting data validation pipeline
+[2026-02-11T12:36:39.306+0000] {validation.py:33} INFO - Validating required columns
+[2026-02-11T12:36:39.311+0000] {validation.py:39} INFO - Schema validation passed
+[2026-02-11T12:36:39.312+0000] {validation.py:44} INFO - Applying validation rules
+[2026-02-11T12:36:40.276+0000] {validation.py:48} INFO - Total records received: 57000
+[2026-02-11T12:36:41.642+0000] {validation.py:68} INFO - Valid records: 57000
+[2026-02-11T12:36:41.643+0000] {validation.py:69} WARNING - Quarantined records: 0
+[2026-02-11T12:36:41.646+0000] {validation.py:87} INFO - No quarantine records found
+[2026-02-11T12:36:41.647+0000] {validation.py:89} INFO - Data validation pipeline completed successfully
+[2026-02-11T12:36:41.986+0000] {run_transformation.py:37} INFO - Valid records: 57000
+[2026-02-11T12:36:41.988+0000] {run_transformation.py:39} INFO - Computing KPIs
+[2026-02-11T12:36:42.155+0000] {kpis.py:20} INFO - ================== STARTING KPI IMPLEMENTATION ===================
+[2026-02-11T12:36:42.158+0000] {kpis.py:22} INFO - Computing KPI: Average Fare by Airline
+[2026-02-11T12:36:42.246+0000] {kpis.py:42} INFO - Computing KPI: Booking Count by Airline
+[2026-02-11T12:36:42.384+0000] {kpis.py:62} INFO - Computing KPI: Most Popular Routes
+[2026-02-11T12:36:42.499+0000] {kpis.py:93} INFO - Computing KPI: Seasonal Fare Variation
+[2026-02-11T12:36:42.681+0000] {run_transformation.py:48} INFO - Transformation step completed successfully
+[2026-02-11T12:36:42.705+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:42.706+0000] {db.py:67} INFO - Postgresql engine created successfully
+[2026-02-11T12:36:42.735+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:42.736+0000] {loaders.py:13} INFO - Deleting existing records from analytics.avg_fare_by_airline for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+[2026-02-11T12:36:47.198+0000] {loaders.py:38} INFO - Loaded avg_fare_by_airline successfully
+[2026-02-11T12:36:47.217+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:47.218+0000] {db.py:67} INFO - Postgresql engine created successfully
+[2026-02-11T12:36:47.236+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:47.237+0000] {loaders.py:13} INFO - Deleting existing records from analytics.booking_count_by_airline for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+[2026-02-11T12:36:48.135+0000] {loaders.py:56} INFO - Loaded booking_count_by_airline successfully
+[2026-02-11T12:36:48.154+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:48.155+0000] {db.py:67} INFO - Postgresql engine created successfully
+[2026-02-11T12:36:48.173+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:48.174+0000] {loaders.py:13} INFO - Deleting existing records from analytics.popular_routes for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+[2026-02-11T12:36:48.968+0000] {loaders.py:92} INFO - Loaded popular_routes successfully
+[2026-02-11T12:36:48.987+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:48.988+0000] {db.py:67} INFO - Postgresql engine created successfully
+[2026-02-11T12:36:49.006+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:49.007+0000] {loaders.py:13} INFO - Deleting existing records from analytics.seasonal_fare_stats for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+[2026-02-11T12:36:49.841+0000] {loaders.py:74} INFO - Loaded seasonal_fare_stats successfully
+[2026-02-11T12:36:49.866+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:49.869+0000] {db.py:67} INFO - Postgresql engine created successfully
+[2026-02-11T12:36:49.892+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T12:36:49.895+0000] {loaders.py:13} INFO - Deleting existing records from analytics.flight_prices for batch_id=manual__2026-02-11T12:17:03.723831+00:00
+[2026-02-11T12:36:54.159+0000] {loaders.py:110} INFO - Loaded flight_prices successfully
+[2026-02-11T12:36:54.492+0000] {run_transformation.py:64} INFO - Spark session stopped
+[2026-02-11T12:36:54.493+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-02-11T12:36:54.513+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=flight_price_ingestion_dag, task_id=transformation, execution_date=20260211T123613, start_date=20260211T123627, end_date=20260211T123654
+[2026-02-11T12:36:54.551+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-11T12:36:54.573+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

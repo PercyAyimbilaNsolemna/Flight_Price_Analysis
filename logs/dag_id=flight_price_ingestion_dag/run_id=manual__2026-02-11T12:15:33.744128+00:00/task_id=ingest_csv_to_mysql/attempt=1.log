@@ -1,0 +1,136 @@
+[2026-02-11T12:15:36.919+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-11T12:15:33.744128+00:00 [queued]>
+[2026-02-11T12:15:36.930+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-11T12:15:33.744128+00:00 [queued]>
+[2026-02-11T12:15:36.931+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-11T12:15:36.951+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): ingest_csv_to_mysql> on 2026-02-11 12:15:33.744128+00:00
+[2026-02-11T12:15:36.961+0000] {standard_task_runner.py:60} INFO - Started process 180 to run task
+[2026-02-11T12:15:36.965+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'flight_price_ingestion_dag', 'ingest_csv_to_mysql', 'manual__2026-02-11T12:15:33.744128+00:00', '--job-id', '339', '--raw', '--subdir', 'DAGS_FOLDER/flight_price_pipeline.py', '--cfg-path', '/tmp/tmp50z93jy2']
+[2026-02-11T12:15:36.968+0000] {standard_task_runner.py:88} INFO - Job 339: Subtask ingest_csv_to_mysql
+[2026-02-11T12:15:37.086+0000] {task_command.py:423} INFO - Running <TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-11T12:15:33.744128+00:00 [running]> on host 529270e28186
+[2026-02-11T12:15:37.218+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineering' AIRFLOW_CTX_DAG_ID='flight_price_ingestion_dag' AIRFLOW_CTX_TASK_ID='ingest_csv_to_mysql' AIRFLOW_CTX_EXECUTION_DATE='2026-02-11T12:15:33.744128+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-11T12:15:33.744128+00:00'
+[2026-02-11T12:15:37.221+0000] {csv_reader.py:84} INFO - CSV Ingestion to MySQL Started Successfully
+[2026-02-11T12:15:37.226+0000] {csv_reader.py:86} INFO - {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-11T12:15:33.744128+00:00', 'ingestion_date': '2026-02-11', 'csv_path': '/opt/***/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+[2026-02-11T12:15:37.709+0000] {csv_reader.py:102} INFO - {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-11T12:15:33.744128+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+[2026-02-11T12:15:37.710+0000] {csv_reader.py:111} INFO - Renaming columns
+[2026-02-11T12:15:37.719+0000] {csv_reader.py:115} INFO - Extracting columns
+[2026-02-11T12:15:37.728+0000] {csv_reader.py:119} INFO - Parsing datetime
+[2026-02-11T12:15:37.761+0000] {csv_reader.py:124} INFO - Adding batch_id and ingestion date
+[2026-02-11T12:15:37.763+0000] {csv_reader.py:129} INFO - Computing row checksum
+[2026-02-11T12:15:41.386+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-02-11T12:15:41.387+0000] {base.py:83} INFO - Using connection ID 'mysql_staging' for task execution.
+[2026-02-11T12:15:41.387+0000] {db.py:37} INFO - MySQL SQLAlchemy engine created successfully
+[2026-02-11T12:15:41.452+0000] {csv_reader.py:175} INFO - Ingesting data to mysql
+[2026-02-11T12:15:41.469+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/mysql/connector/connection_cext.py", line 535, in cmd_query
+    self._cmysql.query(query,
+_mysql_connector.MySQLInterfaceError: Table 'flight_staging.flight_price_staging' doesn't exist
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1910, in _execute_context
+    self.dialect.do_execute(
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/engine/default.py", line 736, in do_execute
+    cursor.execute(statement, parameters)
+  File "/home/airflow/.local/lib/python3.8/site-packages/mysql/connector/cursor_cext.py", line 269, in execute
+    result = self._cnx.cmd_query(stmt, raw=self._raw,
+  File "/home/airflow/.local/lib/python3.8/site-packages/mysql/connector/connection_cext.py", line 540, in cmd_query
+    raise errors.get_mysql_exception(exc.errno, msg=exc.msg,
+mysql.connector.errors.ProgrammingError: 1146 (42S02): Table 'flight_staging.flight_price_staging' doesn't exist
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/src/ingestion/csv_reader.py", line 177, in ingest_csv
+    result = conn.execute(text(load_sql))
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1385, in execute
+    return meth(self, multiparams, params, _EMPTY_EXECUTION_OPTS)
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/sql/elements.py", line 334, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1577, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1953, in _execute_context
+    self._handle_dbapi_exception(
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 2134, in _handle_dbapi_exception
+    util.raise_(
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1910, in _execute_context
+    self.dialect.do_execute(
+  File "/home/airflow/.local/lib/python3.8/site-packages/sqlalchemy/engine/default.py", line 736, in do_execute
+    cursor.execute(statement, parameters)
+  File "/home/airflow/.local/lib/python3.8/site-packages/mysql/connector/cursor_cext.py", line 269, in execute
+    result = self._cnx.cmd_query(stmt, raw=self._raw,
+  File "/home/airflow/.local/lib/python3.8/site-packages/mysql/connector/connection_cext.py", line 540, in cmd_query
+    raise errors.get_mysql_exception(exc.errno, msg=exc.msg,
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) 1146 (42S02): Table 'flight_staging.flight_price_staging' doesn't exist
+[SQL: 
+    LOAD DATA LOCAL INFILE '/opt/airflow/data/tmp/flight_price_staging.csv'
+    INTO TABLE flight_price_staging
+    FIELDS TERMINATED BY ','
+    ENCLOSED BY '"'
+    LINES TERMINATED BY '\n'
+    (
+        airline,
+        source_code,
+        source_name,
+        destination_code,
+        destination_name,
+        departure_datetime,
+        arrival_datetime,
+        duration_hours,
+        stopovers,
+        aircraft_type,
+        travel_class,
+        booking_source,
+        base_fare_bdt,
+        tax_surcharge_bdt,
+        total_fare_bdt,
+        seasonality,
+        days_before_departure,
+        batch_id,
+        ingestion_date,
+        row_checksum
+    )
+    ]
+(Background on this error at: https://sqlalche.me/e/14/f405)
+[2026-02-11T12:15:41.518+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=flight_price_ingestion_dag, task_id=ingest_csv_to_mysql, execution_date=20260211T121533, start_date=20260211T121536, end_date=20260211T121541
+[2026-02-11T12:15:41.530+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 339 for task ingest_csv_to_mysql ((mysql.connector.errors.ProgrammingError) 1146 (42S02): Table 'flight_staging.flight_price_staging' doesn't exist
+[SQL: 
+    LOAD DATA LOCAL INFILE '/opt/airflow/data/tmp/flight_price_staging.csv'
+    INTO TABLE flight_price_staging
+    FIELDS TERMINATED BY ','
+    ENCLOSED BY '"'
+    LINES TERMINATED BY '\n'
+    (
+        airline,
+        source_code,
+        source_name,
+        destination_code,
+        destination_name,
+        departure_datetime,
+        arrival_datetime,
+        duration_hours,
+        stopovers,
+        aircraft_type,
+        travel_class,
+        booking_source,
+        base_fare_bdt,
+        tax_surcharge_bdt,
+        total_fare_bdt,
+        seasonality,
+        days_before_departure,
+        batch_id,
+        ingestion_date,
+        row_checksum
+    )
+    ]
+(Background on this error at: https://sqlalche.me/e/14/f405); 180)
+[2026-02-11T12:15:41.553+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-02-11T12:15:41.577+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

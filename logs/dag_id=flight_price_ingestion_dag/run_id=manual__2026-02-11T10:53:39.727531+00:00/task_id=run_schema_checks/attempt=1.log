@@ -1,0 +1,20 @@
+[2026-02-11T10:53:41.872+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.run_schema_checks manual__2026-02-11T10:53:39.727531+00:00 [queued]>
+[2026-02-11T10:53:41.882+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.run_schema_checks manual__2026-02-11T10:53:39.727531+00:00 [queued]>
+[2026-02-11T10:53:41.884+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-11T10:53:41.915+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): run_schema_checks> on 2026-02-11 10:53:39.727531+00:00
+[2026-02-11T10:53:41.925+0000] {standard_task_runner.py:60} INFO - Started process 217 to run task
+[2026-02-11T10:53:41.930+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'flight_price_ingestion_dag', 'run_schema_checks', 'manual__2026-02-11T10:53:39.727531+00:00', '--job-id', '323', '--raw', '--subdir', 'DAGS_FOLDER/flight_price_pipeline.py', '--cfg-path', '/tmp/tmpeqhiebzj']
+[2026-02-11T10:53:41.934+0000] {standard_task_runner.py:88} INFO - Job 323: Subtask run_schema_checks
+[2026-02-11T10:53:42.087+0000] {task_command.py:423} INFO - Running <TaskInstance: flight_price_ingestion_dag.run_schema_checks manual__2026-02-11T10:53:39.727531+00:00 [running]> on host 529270e28186
+[2026-02-11T10:53:42.290+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineering' AIRFLOW_CTX_DAG_ID='flight_price_ingestion_dag' AIRFLOW_CTX_TASK_ID='run_schema_checks' AIRFLOW_CTX_EXECUTION_DATE='2026-02-11T10:53:39.727531+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-11T10:53:39.727531+00:00'
+[2026-02-11T10:53:42.300+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-02-11T10:53:42.301+0000] {base.py:83} INFO - Using connection ID 'mysql_staging' for task execution.
+[2026-02-11T10:53:42.303+0000] {db.py:37} INFO - MySQL SQLAlchemy engine created successfully
+[2026-02-11T10:53:42.575+0000] {schema_checks.py:45} INFO - Table existence check passed
+[2026-02-11T10:53:42.580+0000] {schema_checks.py:76} INFO - Required columns check passed
+[2026-02-11T10:53:42.785+0000] {schema_checks.py:96} INFO - Row checksum uniqueness check passed
+[2026-02-11T10:53:42.787+0000] {schema_checks.py:27} INFO - All schema checks passed successfully
+[2026-02-11T10:53:42.790+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-02-11T10:53:42.818+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=flight_price_ingestion_dag, task_id=run_schema_checks, execution_date=20260211T105339, start_date=20260211T105341, end_date=20260211T105342
+[2026-02-11T10:53:42.871+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-11T10:53:42.909+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

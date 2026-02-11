@@ -1,0 +1,152 @@
+[2026-02-11T13:09:44.554+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: schema_bootstrap_dag.create_postgres_analytics_tables manual__2026-02-11T13:09:41.317234+00:00 [queued]>
+[2026-02-11T13:09:44.566+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: schema_bootstrap_dag.create_postgres_analytics_tables manual__2026-02-11T13:09:41.317234+00:00 [queued]>
+[2026-02-11T13:09:44.567+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-02-11T13:09:44.583+0000] {taskinstance.py:2191} INFO - Executing <Task(PostgresOperator): create_postgres_analytics_tables> on 2026-02-11 13:09:41.317234+00:00
+[2026-02-11T13:09:44.589+0000] {standard_task_runner.py:60} INFO - Started process 504 to run task
+[2026-02-11T13:09:44.594+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'schema_bootstrap_dag', 'create_postgres_analytics_tables', 'manual__2026-02-11T13:09:41.317234+00:00', '--job-id', '360', '--raw', '--subdir', 'DAGS_FOLDER/schema_bootstrap_dag.py', '--cfg-path', '/tmp/tmplscx705t']
+[2026-02-11T13:09:44.597+0000] {standard_task_runner.py:88} INFO - Job 360: Subtask create_postgres_analytics_tables
+[2026-02-11T13:09:44.685+0000] {task_command.py:423} INFO - Running <TaskInstance: schema_bootstrap_dag.create_postgres_analytics_tables manual__2026-02-11T13:09:41.317234+00:00 [running]> on host 529270e28186
+[2026-02-11T13:09:44.797+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='schema_bootstrap_dag' AIRFLOW_CTX_TASK_ID='create_postgres_analytics_tables' AIRFLOW_CTX_EXECUTION_DATE='2026-02-11T13:09:41.317234+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-11T13:09:41.317234+00:00'
+[2026-02-11T13:09:44.799+0000] {sql.py:276} INFO - Executing: CREATE SCHEMA IF NOT EXISTS analytics;
+
+CREATE TABLE IF NOT EXISTS analytics.flight_prices (
+    id BIGSERIAL PRIMARY KEY,
+
+    batch_id VARCHAR(64) NOT NULL,
+
+    airline VARCHAR(100),
+
+    source_code VARCHAR(10),
+    destination_code VARCHAR(10),
+
+    base_fare NUMERIC(10,2),
+    tax_surcharge NUMERIC(10,2),
+    total_fare NUMERIC(10,2),
+
+    travel_date DATE,
+    travel_class VARCHAR(20),
+
+    season VARCHAR(20),
+    is_peak_season BOOLEAN,
+
+    days_before_departure INT,
+
+    load_timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_flight_prices_airline
+ON analytics.flight_prices (airline);
+
+CREATE INDEX IF NOT EXISTS idx_flight_prices_route
+ON analytics.flight_prices (source_code, destination_code);
+
+CREATE INDEX IF NOT EXISTS idx_flight_prices_travel_date
+ON analytics.flight_prices (travel_date);
+
+
+CREATE TABLE IF NOT EXISTS analytics.avg_fare_by_airline (
+    batch_id VARCHAR(64) NOT NULL,
+    airline VARCHAR(100),
+    avg_fare NUMERIC(10,2),
+    record_date DATE DEFAULT CURRENT_DATE,
+    CONSTRAINT uq_avg_fare_batch_airline UNIQUE (batch_id, airline)
+);
+
+CREATE TABLE IF NOT EXISTS analytics.seasonal_fare_stats (
+    batch_id VARCHAR(64) NOT NULL,
+    season VARCHAR(20),
+    avg_fare NUMERIC(10,2),
+    record_date DATE DEFAULT CURRENT_DATE,
+    CONSTRAINT uq_seasonal_batch_season UNIQUE (batch_id, season)
+);
+
+CREATE TABLE IF NOT EXISTS analytics.booking_count_by_airline (
+    batch_id VARCHAR(64) NOT NULL,
+    airline VARCHAR(100),
+    booking_count INT,
+    record_date DATE DEFAULT CURRENT_DATE,
+    CONSTRAINT uq_booking_batch_airline UNIQUE (batch_id, airline)
+);
+
+CREATE TABLE IF NOT EXISTS analytics.popular_routes (
+    batch_id VARCHAR(64) NOT NULL,
+    source_city VARCHAR(100),
+    destination_city VARCHAR(100),
+    booking_count INT,
+    record_date DATE DEFAULT CURRENT_DATE,
+    CONSTRAINT uq_routes_batch UNIQUE (batch_id, source_city, destination_city)
+);
+[2026-02-11T13:09:44.816+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T13:09:44.832+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-11T13:09:44.842+0000] {sql.py:450} INFO - Running statement: CREATE SCHEMA IF NOT EXISTS analytics;
+
+CREATE TABLE IF NOT EXISTS analytics.flight_prices (
+    id BIGSERIAL PRIMARY KEY,
+
+    batch_id VARCHAR(64) NOT NULL,
+
+    airline VARCHAR(100),
+
+    source_code VARCHAR(10),
+    destination_code VARCHAR(10),
+
+    base_fare NUMERIC(10,2),
+    tax_surcharge NUMERIC(10,2),
+    total_fare NUMERIC(10,2),
+
+    travel_date DATE,
+    travel_class VARCHAR(20),
+
+    season VARCHAR(20),
+    is_peak_season BOOLEAN,
+
+    days_before_departure INT,
+
+    load_timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_flight_prices_airline
+ON analytics.flight_prices (airline);
+
+CREATE INDEX IF NOT EXISTS idx_flight_prices_route
+ON analytics.flight_prices (source_code, destination_code);
+
+CREATE INDEX IF NOT EXISTS idx_flight_prices_travel_date
+ON analytics.flight_prices (travel_date);
+
+
+CREATE TABLE IF NOT EXISTS analytics.avg_fare_by_airline (
+    batch_id VARCHAR(64) NOT NULL,
+    airline VARCHAR(100),
+    avg_fare NUMERIC(10,2),
+    record_date DATE DEFAULT CURRENT_DATE,
+    CONSTRAINT uq_avg_fare_batch_airline UNIQUE (batch_id, airline)
+);
+
+CREATE TABLE IF NOT EXISTS analytics.seasonal_fare_stats (
+    batch_id VARCHAR(64) NOT NULL,
+    season VARCHAR(20),
+    avg_fare NUMERIC(10,2),
+    record_date DATE DEFAULT CURRENT_DATE,
+    CONSTRAINT uq_seasonal_batch_season UNIQUE (batch_id, season)
+);
+
+CREATE TABLE IF NOT EXISTS analytics.booking_count_by_airline (
+    batch_id VARCHAR(64) NOT NULL,
+    airline VARCHAR(100),
+    booking_count INT,
+    record_date DATE DEFAULT CURRENT_DATE,
+    CONSTRAINT uq_booking_batch_airline UNIQUE (batch_id, airline)
+);
+
+CREATE TABLE IF NOT EXISTS analytics.popular_routes (
+    batch_id VARCHAR(64) NOT NULL,
+    source_city VARCHAR(100),
+    destination_city VARCHAR(100),
+    booking_count INT,
+    record_date DATE DEFAULT CURRENT_DATE,
+    CONSTRAINT uq_routes_batch UNIQUE (batch_id, source_city, destination_city)
+);, parameters: None
+[2026-02-11T13:09:44.888+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=schema_bootstrap_dag, task_id=create_postgres_analytics_tables, execution_date=20260211T130941, start_date=20260211T130944, end_date=20260211T130944
+[2026-02-11T13:09:44.930+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-11T13:09:44.954+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
