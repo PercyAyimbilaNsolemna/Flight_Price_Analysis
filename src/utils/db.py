@@ -68,7 +68,8 @@ def get_postgres_engine(conn_id: str = "postgres_analytics") -> Engine:
 
     return create_engine(
         url,
-        pool_pre_ping=True
+        pool_pre_ping=True,
+        pool_recycle=1800
     )
 
 
@@ -107,6 +108,25 @@ def execute_query(query: str, params: Optional[dict] = None) -> None:
     except SQLAlchemyError:
         logger.error("Query execution failed", exc_info=True)
         raise
+
+
+# ---------------------------------------------------------
+# POSTGRES JDBC
+# ---------------------------------------------------------
+def get_postgres_jdbc():
+    conn = BaseHook.get_connection("postgres_analytics")
+
+    jdbc_url = (
+        f"jdbc:postgresql://{conn.host}:{conn.port}/{conn.schema}"
+    )
+
+    properties = {
+        "user": conn.login,
+        "password": conn.password,
+        "driver": "org.postgresql.Driver"
+    }
+
+    return jdbc_url, properties
 
 
 def main():
