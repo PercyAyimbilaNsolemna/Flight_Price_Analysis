@@ -114,7 +114,7 @@ def ingest_csv(**context):
 
     logger.info("Extracting columns")
     # Keep only mapped columns
-    df = df[list(CSV_COLUMN_MAP.values())]
+    df = df[list(CSV_COLUMN_MAP.values())]   
 
     logger.info("Parsing datetime")
     # Datetime parsing
@@ -129,6 +129,10 @@ def ingest_csv(**context):
     logger.info("Computing row checksum")
     # Compute row checksums
     df["row_checksum"] = df.apply(compute_row_checksum, axis=1)
+
+    logger.log("Dropping duplicate rows")
+    #Drop duplicates
+    df = (df.drop_duplicates(subset=["row_checksum"], keep="last"))
 
     #Saves the transformed data
     df.to_csv(
@@ -175,6 +179,7 @@ def ingest_csv(**context):
     logger.info("Ingesting data to mysql")
     with engine.begin() as conn:
         result = conn.execute(text(load_sql))
+        logger.info(result)
         inserted_rows = result.rowcount
 
     logger.info(
