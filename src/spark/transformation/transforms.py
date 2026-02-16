@@ -19,8 +19,6 @@ def transform_flight_data(df: DataFrame) -> DataFrame:
 
     logger.info("================== STARTING DATA TRANSFORMATION ===================")
 
-    logger.info("Starting data transformation step")
-
     # --------------------------------------------------
     # 1. Normalize categorical columns
     # --------------------------------------------------
