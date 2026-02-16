@@ -1,6 +1,7 @@
 <div align="center">
 
-# ✈️ Flight Price Analytics Pipeline
+#  Flight Price Analytics Pipeline
+
 ## Spark + Airflow + PostgreSQL ETL System
 
 *Production-Grade Batch Processing for Flight Pricing Intelligence*
@@ -16,7 +17,7 @@
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Pipeline Architecture](#-pipeline-architecture)
@@ -60,7 +61,7 @@ This project implements a production-style batch ETL pipeline for processing fli
 
 ---
 
-## 🏗 Pipeline Architecture
+##  Pipeline Architecture
 
 ### High-Level Architecture
 
@@ -111,7 +112,7 @@ This project implements a production-style batch ETL pipeline for processing fli
 <th width="40%">Contents</th>
 </tr>
 <tr>
-<td><strong>1️⃣ Raw Layer</strong></td>
+<td><strong> Raw Layer</strong></td>
 <td>Source data ingestion</td>
 <td>
 • Flight price CSV files<br>
@@ -119,7 +120,7 @@ This project implements a production-style batch ETL pipeline for processing fli
 </td>
 </tr>
 <tr>
-<td><strong>2️⃣ Staging Layer</strong></td>
+<td><strong> Staging Layer</strong></td>
 <td>Intermediate processing</td>
 <td>
 • Cleaned and validated data<br>
@@ -127,7 +128,7 @@ This project implements a production-style batch ETL pipeline for processing fli
 </td>
 </tr>
 <tr>
-<td><strong>3️⃣ Analytics Layer</strong></td>
+<td><strong> Analytics Layer</strong></td>
 <td>Curated analytics-ready data</td>
 <td>
 • <code>analytics.flight_prices</code><br>
@@ -141,7 +142,7 @@ This project implements a production-style batch ETL pipeline for processing fli
 
 ---
 
-## 🔄 Execution Flow
+##  Execution Flow
 
 The pipeline runs through a single Airflow DAG:
 
@@ -171,7 +172,7 @@ end
 
 ---
 
-## 🛠 Airflow DAG Details
+##  Airflow DAG Details
 
 ### DAG Configuration
 
@@ -225,7 +226,7 @@ Marks the beginning of the DAG.
 
 ---
 
-#### 3️⃣ run_schema_checks
+####  run_schema_checks
 
 <table>
 <tr>
@@ -251,7 +252,7 @@ Marks the beginning of the DAG.
 
 ---
 
-#### 4️⃣ transformation_and_loading
+####  transformation_and_loading
 
 <table>
 <tr>
@@ -312,7 +313,7 @@ Triggers calculation and loading of:<br>
 
 ---
 
-## 📊 KPI Definitions and Computation Logic
+##  KPI Definitions and Computation Logic
 
 All KPIs are computed from:
 
@@ -324,7 +325,7 @@ All KPIs are computed from:
 
 ---
 
-### 1️⃣ Average Fare by Airline
+###  Average Fare by Airline
 
 <table>
 <tr>
@@ -350,7 +351,7 @@ All KPIs are computed from:
 
 ---
 
-### 2️⃣ Booking Count by Airline
+###  Booking Count by Airline
 
 <table>
 <tr>
@@ -376,7 +377,7 @@ All KPIs are computed from:
 
 ---
 
-### 3️⃣ Seasonal Fare Statistics
+###  Seasonal Fare Statistics
 
 <table>
 <tr>
@@ -406,7 +407,7 @@ All KPIs are computed from:
 
 ---
 
-### 4️⃣ Popular Routes
+###  Popular Routes
 
 <table>
 <tr>
@@ -432,7 +433,7 @@ All KPIs are computed from:
 
 ---
 
-## 🔁 Loading Strategy (Idempotent Upsert)
+##  Loading Strategy (Idempotent Upsert)
 
 ### Evolution
 
@@ -477,7 +478,7 @@ All KPIs are computed from:
 
 ---
 
-## ⚙️ Key Design Decisions
+##  Key Design Decisions
 
 <table>
 <tr>
@@ -508,9 +509,9 @@ All KPIs are computed from:
 
 ---
 
-## 🚧 Challenges and Solutions
+##  Challenges and Solutions
 
-### 1️⃣ Spark + Postgres Upsert Limitation
+###  Spark + Postgres Upsert Limitation
 
 <table>
 <tr>
@@ -529,7 +530,7 @@ All KPIs are computed from:
 
 ---
 
-### 2️⃣ Ensuring Idempotency
+###  Ensuring Idempotency
 
 <table>
 <tr>
@@ -548,7 +549,7 @@ Introduced:<br>
 
 ---
 
-### 3️⃣ Schema Alignment Issues
+###  Schema Alignment Issues
 
 <table>
 <tr>
@@ -567,7 +568,7 @@ Introduced:<br>
 
 ---
 
-### 4️⃣ Centralizing Transformation Logic
+###  Centralizing Transformation Logic
 
 <table>
 <tr>
@@ -589,7 +590,7 @@ This:<br>
 
 ---
 
-## 🚀 Production Readiness Considerations
+##  Production Readiness Considerations
 
 If scaling further:
 
@@ -616,7 +617,7 @@ If scaling further:
 
 ---
 
-## 🎯 Final Outcome
+##  Final Outcome
 
 This project demonstrates:
 
