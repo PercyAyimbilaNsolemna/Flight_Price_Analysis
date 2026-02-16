@@ -15,7 +15,7 @@ from src.spark.spark_session import assert_postgres_driver
 logger = get_logger(name="Transformation")
 
 
-def transformation_step():
+def transformation_and_validate():
     logger.info("===== TRANSFORMATION STEP STARTED =====")
 
     spark = None
@@ -25,7 +25,7 @@ def transformation_step():
         logger.info("Reading staging data from MySQL")
         flight_data = read_mysql_table(spark=spark)
 
-        if flight_data.rdd.isEmpty():
+        if flight_data.isEmpty():
             raise ValueError("Staging table is empty. Aborting transformation.")
 
         logger.info("Transforming data")
@@ -34,25 +34,7 @@ def transformation_step():
         logger.info("Running validation pipeline")
         valid_data = run_validation_pipeline(df=transformed_data)
 
-        logger.info(f"Valid records: {valid_data.count()}")
-
-        logger.info("Computing KPIs")
-        batch_id = transformed_data.select("batch_id").first()[0]
-        avg_fare_df = kpi_average_fare_by_airline(valid_data, batch_id)
-        booking_df = kpi_booking_count_by_airline(valid_data, batch_id)
-        routes_df = kpi_most_popular_routes(valid_data, batch_id)
-        seasonal_df = kpi_seasonal_fare_variation(valid_data, batch_id)
-
-        transformed_price_data = transform_price_data(valid_data)
-
-        logger.info("Transformation step completed successfully")
-
-
-        load_avg_fare_by_airline(avg_fare_df, batch_id)
-        load_booking_count_by_airline(booking_df, batch_id)
-        load_popular_routes(routes_df, batch_id)
-        load_seasonal_fare_stats(seasonal_df, batch_id)
-        load_flight_prices(transformed_price_data, batch_id)
+        valid_data.write.mode("overwrite").parquet("/opt/airflow/data/transformed")
 
     except Exception:
         logger.exception("Transformation step failed")
