@@ -130,7 +130,7 @@ def ingest_csv(**context):
     # Compute row checksums
     df["row_checksum"] = df.apply(compute_row_checksum, axis=1)
 
-    logger.log("Dropping duplicate rows")
+    logger.info("Dropping duplicate rows")
     #Drop duplicates
     df = (df.drop_duplicates(subset=["row_checksum"], keep="last"))
 
