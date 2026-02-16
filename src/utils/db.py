@@ -1,6 +1,3 @@
-# src/utils/db.py
-
-import logging
 from typing import Optional
 
 from sqlalchemy import create_engine, text
