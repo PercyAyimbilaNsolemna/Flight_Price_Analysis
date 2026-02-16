@@ -1,0 +1,28 @@
+[2026-02-16T07:18:51.284+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-16T07:18:44.712155+00:00 [queued]>
+[2026-02-16T07:18:51.293+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-16T07:18:44.712155+00:00 [queued]>
+[2026-02-16T07:18:51.294+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-16T07:18:51.313+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): ingest_csv_to_mysql> on 2026-02-16 07:18:44.712155+00:00
+[2026-02-16T07:18:51.318+0000] {standard_task_runner.py:60} INFO - Started process 205 to run task
+[2026-02-16T07:18:51.322+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'flight_price_ingestion_dag', 'ingest_csv_to_mysql', 'manual__2026-02-16T07:18:44.712155+00:00', '--job-id', '382', '--raw', '--subdir', 'DAGS_FOLDER/flight_price_pipeline.py', '--cfg-path', '/tmp/tmpywc1u1rs']
+[2026-02-16T07:18:51.325+0000] {standard_task_runner.py:88} INFO - Job 382: Subtask ingest_csv_to_mysql
+[2026-02-16T07:18:51.486+0000] {task_command.py:423} INFO - Running <TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-16T07:18:44.712155+00:00 [running]> on host 529270e28186
+[2026-02-16T07:18:51.681+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='flight_price_ingestion_dag' AIRFLOW_CTX_TASK_ID='ingest_csv_to_mysql' AIRFLOW_CTX_EXECUTION_DATE='2026-02-16T07:18:44.712155+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-16T07:18:44.712155+00:00'
+[2026-02-16T07:18:51.684+0000] {csv_reader.py:84} INFO - CSV Ingestion to MySQL Started Successfully
+[2026-02-16T07:18:51.685+0000] {csv_reader.py:86} INFO - {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-16T07:18:44.712155+00:00', 'ingestion_date': '2026-02-16', 'csv_path': '/opt/***/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+[2026-02-16T07:18:52.064+0000] {csv_reader.py:102} INFO - {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-16T07:18:44.712155+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+[2026-02-16T07:18:52.066+0000] {csv_reader.py:111} INFO - Renaming columns
+[2026-02-16T07:18:52.080+0000] {csv_reader.py:115} INFO - Extracting columns
+[2026-02-16T07:18:52.094+0000] {csv_reader.py:119} INFO - Parsing datetime
+[2026-02-16T07:18:52.138+0000] {csv_reader.py:124} INFO - Adding batch_id and ingestion date
+[2026-02-16T07:18:52.141+0000] {csv_reader.py:129} INFO - Computing row checksum
+[2026-02-16T07:18:54.688+0000] {csv_reader.py:133} INFO - Dropping duplicate rows
+[2026-02-16T07:18:56.593+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-02-16T07:18:56.595+0000] {base.py:83} INFO - Using connection ID 'mysql_staging' for task execution.
+[2026-02-16T07:18:56.596+0000] {db.py:34} INFO - MySQL SQLAlchemy engine created successfully
+[2026-02-16T07:18:57.159+0000] {csv_reader.py:179} INFO - Ingesting data to mysql
+[2026-02-16T07:19:02.080+0000] {csv_reader.py:182} INFO - <sqlalchemy.engine.cursor.LegacyCursorResult object at 0x7dfdd1b33a00>
+[2026-02-16T07:19:02.085+0000] {csv_reader.py:185} INFO - {'event': 'ingestion_completed', 'batch_id': 'manual__2026-02-16T07:18:44.712155+00:00', 'rows_read': 57000, 'rows_inserted': 0, 'rows_ignored': 57000}
+[2026-02-16T07:19:02.090+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-02-16T07:19:02.107+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=flight_price_ingestion_dag, task_id=ingest_csv_to_mysql, execution_date=20260216T071844, start_date=20260216T071851, end_date=20260216T071902
+[2026-02-16T07:19:02.161+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-16T07:19:02.208+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

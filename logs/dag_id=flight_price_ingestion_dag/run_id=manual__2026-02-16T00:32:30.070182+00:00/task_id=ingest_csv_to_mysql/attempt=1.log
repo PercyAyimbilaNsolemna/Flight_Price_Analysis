@@ -1,0 +1,32 @@
+[2026-02-16T00:32:34.921+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-16T00:32:30.070182+00:00 [queued]>
+[2026-02-16T00:32:34.929+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-16T00:32:30.070182+00:00 [queued]>
+[2026-02-16T00:32:34.930+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-16T00:32:34.943+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): ingest_csv_to_mysql> on 2026-02-16 00:32:30.070182+00:00
+[2026-02-16T00:32:34.949+0000] {standard_task_runner.py:60} INFO - Started process 194 to run task
+[2026-02-16T00:32:34.953+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'flight_price_ingestion_dag', 'ingest_csv_to_mysql', 'manual__2026-02-16T00:32:30.070182+00:00', '--job-id', '373', '--raw', '--subdir', 'DAGS_FOLDER/flight_price_pipeline.py', '--cfg-path', '/tmp/tmp693iutxb']
+[2026-02-16T00:32:34.956+0000] {standard_task_runner.py:88} INFO - Job 373: Subtask ingest_csv_to_mysql
+[2026-02-16T00:32:35.039+0000] {task_command.py:423} INFO - Running <TaskInstance: flight_price_ingestion_dag.ingest_csv_to_mysql manual__2026-02-16T00:32:30.070182+00:00 [running]> on host 529270e28186
+[2026-02-16T00:32:35.246+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='flight_price_ingestion_dag' AIRFLOW_CTX_TASK_ID='ingest_csv_to_mysql' AIRFLOW_CTX_EXECUTION_DATE='2026-02-16T00:32:30.070182+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-16T00:32:30.070182+00:00'
+[2026-02-16T00:32:35.248+0000] {csv_reader.py:84} INFO - CSV Ingestion to MySQL Started Successfully
+[2026-02-16T00:32:35.252+0000] {csv_reader.py:86} INFO - {'event': 'ingestion_started', 'batch_id': 'manual__2026-02-16T00:32:30.070182+00:00', 'ingestion_date': '2026-02-16', 'csv_path': '/opt/***/data/raw_data/Flight_Price_Dataset_of_Bangladesh.csv'}
+[2026-02-16T00:32:35.738+0000] {csv_reader.py:102} INFO - {'event': 'csv_loaded', 'batch_id': 'manual__2026-02-16T00:32:30.070182+00:00', 'rows_read': 57000, 'columns': ['Airline', 'Source', 'Source Name', 'Destination', 'Destination Name', 'Departure Date & Time', 'Arrival Date & Time', 'Duration (hrs)', 'Stopovers', 'Aircraft Type', 'Class', 'Booking Source', 'Base Fare (BDT)', 'Tax & Surcharge (BDT)', 'Total Fare (BDT)', 'Seasonality', 'Days Before Departure']}
+[2026-02-16T00:32:35.740+0000] {csv_reader.py:111} INFO - Renaming columns
+[2026-02-16T00:32:35.753+0000] {csv_reader.py:115} INFO - Extracting columns
+[2026-02-16T00:32:35.766+0000] {csv_reader.py:119} INFO - Parsing datetime
+[2026-02-16T00:32:35.823+0000] {csv_reader.py:124} INFO - Adding batch_id and ingestion date
+[2026-02-16T00:32:35.826+0000] {csv_reader.py:129} INFO - Computing row checksum
+[2026-02-16T00:32:38.161+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/src/ingestion/csv_reader.py", line 133, in ingest_csv
+    logger.log("Dropping duplicate rows")
+TypeError: log() missing 1 required positional argument: 'msg'
+[2026-02-16T00:32:38.179+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=flight_price_ingestion_dag, task_id=ingest_csv_to_mysql, execution_date=20260216T003230, start_date=20260216T003234, end_date=20260216T003238
+[2026-02-16T00:32:38.193+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 373 for task ingest_csv_to_mysql (log() missing 1 required positional argument: 'msg'; 194)
+[2026-02-16T00:32:38.224+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-02-16T00:32:38.273+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

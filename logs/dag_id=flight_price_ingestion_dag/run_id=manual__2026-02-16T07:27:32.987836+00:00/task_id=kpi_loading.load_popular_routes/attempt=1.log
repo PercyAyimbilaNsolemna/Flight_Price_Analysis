@@ -1,0 +1,22 @@
+[2026-02-16T07:28:56.784+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.kpi_loading.load_popular_routes manual__2026-02-16T07:27:32.987836+00:00 [queued]>
+[2026-02-16T07:28:56.808+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.kpi_loading.load_popular_routes manual__2026-02-16T07:27:32.987836+00:00 [queued]>
+[2026-02-16T07:28:56.810+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-16T07:28:56.840+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): kpi_loading.load_popular_routes> on 2026-02-16 07:27:32.987836+00:00
+[2026-02-16T07:28:56.861+0000] {standard_task_runner.py:60} INFO - Started process 1724 to run task
+[2026-02-16T07:28:56.867+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'flight_price_ingestion_dag', 'kpi_loading.load_popular_routes', 'manual__2026-02-16T07:27:32.987836+00:00', '--job-id', '409', '--raw', '--subdir', 'DAGS_FOLDER/flight_price_pipeline.py', '--cfg-path', '/tmp/tmp8l2ocqc3']
+[2026-02-16T07:28:56.880+0000] {standard_task_runner.py:88} INFO - Job 409: Subtask kpi_loading.load_popular_routes
+[2026-02-16T07:28:57.106+0000] {task_command.py:423} INFO - Running <TaskInstance: flight_price_ingestion_dag.kpi_loading.load_popular_routes manual__2026-02-16T07:27:32.987836+00:00 [running]> on host 529270e28186
+[2026-02-16T07:28:57.368+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='flight_price_ingestion_dag' AIRFLOW_CTX_TASK_ID='kpi_loading.load_popular_routes' AIRFLOW_CTX_EXECUTION_DATE='2026-02-16T07:27:32.987836+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-16T07:27:32.987836+00:00'
+[2026-02-16T07:28:57.378+0000] {kpi_load_tasks.py:82} INFO - ===== Loading Popular Routes KPI STARTED =====
+[2026-02-16T07:28:57.381+0000] {spark_session.py:16} INFO - ================== STARTING SPARK SESSION =================
+[2026-02-16T07:29:24.708+0000] {kpi_load_tasks.py:90} INFO - Loading Popular Routes KPI into PostgreSQL
+[2026-02-16T07:29:24.795+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-16T07:29:24.796+0000] {db.py:64} INFO - Postgresql engine created successfully
+[2026-02-16T07:29:24.873+0000] {base.py:83} INFO - Using connection ID 'postgres_analytics' for task execution.
+[2026-02-16T07:29:36.085+0000] {loaders.py:82} INFO - Loaded popular_routes successfully
+[2026-02-16T07:29:36.098+0000] {kpi_load_tasks.py:93} INFO - Popular Routes KPI loaded successfully
+[2026-02-16T07:29:36.875+0000] {kpi_load_tasks.py:102} INFO - Spark session stopped
+[2026-02-16T07:29:36.895+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-02-16T07:29:36.964+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=flight_price_ingestion_dag, task_id=kpi_loading.load_popular_routes, execution_date=20260216T072732, start_date=20260216T072856, end_date=20260216T072936
+[2026-02-16T07:29:37.110+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-16T07:29:37.202+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

@@ -1,0 +1,22 @@
+[2026-02-16T07:28:11.676+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.kpi_computation.compute_avg_fare manual__2026-02-16T07:27:32.987836+00:00 [queued]>
+[2026-02-16T07:28:11.690+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: flight_price_ingestion_dag.kpi_computation.compute_avg_fare manual__2026-02-16T07:27:32.987836+00:00 [queued]>
+[2026-02-16T07:28:11.691+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-16T07:28:11.709+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): kpi_computation.compute_avg_fare> on 2026-02-16 07:27:32.987836+00:00
+[2026-02-16T07:28:11.716+0000] {standard_task_runner.py:60} INFO - Started process 516 to run task
+[2026-02-16T07:28:11.720+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'flight_price_ingestion_dag', 'kpi_computation.compute_avg_fare', 'manual__2026-02-16T07:27:32.987836+00:00', '--job-id', '402', '--raw', '--subdir', 'DAGS_FOLDER/flight_price_pipeline.py', '--cfg-path', '/tmp/tmpcu8_sfra']
+[2026-02-16T07:28:11.725+0000] {standard_task_runner.py:88} INFO - Job 402: Subtask kpi_computation.compute_avg_fare
+[2026-02-16T07:28:11.821+0000] {task_command.py:423} INFO - Running <TaskInstance: flight_price_ingestion_dag.kpi_computation.compute_avg_fare manual__2026-02-16T07:27:32.987836+00:00 [running]> on host 529270e28186
+[2026-02-16T07:28:11.970+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='flight_price_ingestion_dag' AIRFLOW_CTX_TASK_ID='kpi_computation.compute_avg_fare' AIRFLOW_CTX_EXECUTION_DATE='2026-02-16T07:27:32.987836+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-16T07:27:32.987836+00:00'
+[2026-02-16T07:28:11.973+0000] {kpi_tasks.py:46} INFO - ===== KPI: Average Fare by Airline STARTED =====
+[2026-02-16T07:28:11.975+0000] {spark_session.py:16} INFO - ================== STARTING SPARK SESSION =================
+[2026-02-16T07:28:25.932+0000] {kpi_tasks.py:32} INFO - Reading curated flight dataset
+[2026-02-16T07:28:44.151+0000] {kpi_tasks.py:55} INFO - Batch ID detected: manual__2026-02-11T12:17:03.723831+00:00
+[2026-02-16T07:28:44.154+0000] {kpis.py:20} INFO - ================== STARTING KPI IMPLEMENTATION ===================
+[2026-02-16T07:28:44.156+0000] {kpis.py:22} INFO - Computing KPI: Average Fare by Airline
+[2026-02-16T07:28:44.829+0000] {kpi_tasks.py:60} INFO - Writing KPI output → /opt/***/data/kpis/avg_fare
+[2026-02-16T07:28:53.367+0000] {kpi_tasks.py:64} INFO - Average Fare KPI computed successfully
+[2026-02-16T07:28:54.041+0000] {kpi_tasks.py:73} INFO - Spark session stopped
+[2026-02-16T07:28:54.046+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-02-16T07:28:54.104+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=flight_price_ingestion_dag, task_id=kpi_computation.compute_avg_fare, execution_date=20260216T072732, start_date=20260216T072811, end_date=20260216T072854
+[2026-02-16T07:28:54.183+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-16T07:28:54.251+0000] {taskinstance.py:3280} INFO - 5 downstream tasks scheduled from follow-on schedule check
